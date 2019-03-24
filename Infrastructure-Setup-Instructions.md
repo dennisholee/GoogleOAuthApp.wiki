@@ -17,4 +17,5 @@ gcloud datastore indexes create index.yaml
 
 ## Grant permissions to service account
 ```
+gcloud projects add-iam-policy-binding {project_id} --member serviceAccount:googleoauthapp@{project_id}.iam.gserviceaccount.com --role roles/datastore.user
 ```
