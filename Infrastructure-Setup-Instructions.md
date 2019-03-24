@@ -10,6 +10,11 @@ gcloud iam service-accounts keys create googleoauthapp-serviceacc.key --iam-acco
 
 # Google Datastore
 
+## Create datastore index
+```
+gcloud datastore indexes create index.yaml
+```
+
 ## Grant permissions to service account
 ```
 ```
