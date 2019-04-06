@@ -22,3 +22,5 @@ gcloud functions deploy user-registration-logger --region asia-east2 --trigger-e
 
 GCP Function Deployment
 [https://cloud.google.com/functions/docs/calling/realtime-database?hl=th](https://cloud.google.com/functions/docs/calling/realtime-database?hl=th)
+
+gcloud functions deploy user-registration-logger --region asia-east2 --trigger-event=providers/google.firebase.database/eventTypes/ref.create --trigger-resource=${DEVSHELL_PROJECT_ID}/_/instances/googleoauthapp/Refresh/{id} --runtime nodejs10
