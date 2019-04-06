@@ -19,3 +19,6 @@ Register firebase listener function
 ```
 gcloud functions deploy user-registration-logger --region asia-east2 --trigger-event=providers/google.firebase.database/eventTypes/ref.create --trigger-resource=firebase --runtime nodejs10
 ```
+
+GCP Function Deployment
+[https://cloud.google.com/functions/docs/calling/realtime-database?hl=th](https://cloud.google.com/functions/docs/calling/realtime-database?hl=th)
